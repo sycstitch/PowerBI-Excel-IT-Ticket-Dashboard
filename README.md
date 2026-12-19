@@ -2,11 +2,14 @@
 
 A CRM-style IT ticket tracker built in Excel, with a Power BI dashboard on top of it. I built it to practice the full BI pipeline end to end: structured data entry, ETL in Power Query, a star-style data model, DAX measures, and a dashboard that refreshes when new rows are added.
 
-> **All data in this repository is fictional sample data.** Names, tickets, sites, and timestamps are made up. Nothing here comes from an employer or any real system.
+> **All data in this repository is fictional sample data to mimic what I built at work.** Names, tickets, sites, and timestamps are made up. Nothing here comes from an employer or any real system.
 
-## Dashboard
+### Dashboard Before Refresh
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard Before Refresh](screenshots/ITTicketDashboard1.png)
+
+### Dashboard After Refresh
+![Dashboard After Refresh](screenshots/ITTicketDashboard2.png)
 
 The dashboard answers the questions a support manager would ask:
 
